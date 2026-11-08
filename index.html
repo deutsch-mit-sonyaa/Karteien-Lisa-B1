@@ -309,6 +309,21 @@ const CARDS = [
 {lesson:"Früher und heute", en:"eine Strafe bekommen", dict:"Strafe", uk:"отримати покарання", ex:"Früher bekam man für Fehler oft eine ___.", ans:"Strafe", col:["eine harte Strafe", "eine Strafe bezahlen"]},
 {lesson:"Früher und heute", en:"(keine) Angst haben", dict:"Angst", uk:"(не) боятися", ex:"Früher hatten die Schüler oft ___ vor dem Lehrer.", ans:"Angst", col:["Angst vor etwas haben", "keine Angst mehr haben"],say:"keine Angst haben"},
 {lesson:"Früher und heute", en:"Medien nutzen", dict:"nutzen", uk:"користуватися медіа", ex:"Schüler müssen lernen, Medien richtig zu ___.", ans:"nutzen", col:["Medien nutzen", "das Internet nutzen"]},
+{lesson:"Plötzlich war alles anders", en:"unzufrieden", dict:"unzufrieden", uk:"незадоволений", ex:"Er ist mit seinem Job schon lange sehr ___.", ans:"unzufrieden", col:["mit der Arbeit unzufrieden sein", "mit dem Ergebnis unzufrieden"]},
+{lesson:"Plötzlich war alles anders", en:"das Gehalt", dict:"Gehalt", uk:"зарплата", ex:"Am Ende des Monats bekommt sie ihr ___.", ans:"Gehalt", col:["ein hohes Gehalt", "das Gehalt erhöhen"]},
+{lesson:"Plötzlich war alles anders", en:"eine Krisensituation", dict:"Krisensituation", uk:"кризова ситуація", ex:"In einer ___ sollte man ruhig bleiben.", ans:"Krisensituation", col:["in einer Krisensituation sein", "eine Krisensituation meistern"]},
+{lesson:"Plötzlich war alles anders", en:"eine Trennung", dict:"Trennung", uk:"розлучення, розрив стосунків", ex:"Nach der ___ ist sie in eine neue Stadt gezogen.", ans:"Trennung", col:["eine schwierige Trennung", "sich nach einer Trennung erholen"]},
+{lesson:"Plötzlich war alles anders", en:"ein Todesfall", dict:"Todesfall", uk:"смерть (близької людини), випадок смерті", ex:"Letztes Jahr gab es einen ___ in unserer Familie.", ans:"Todesfall", col:["einen Todesfall erleben", "ein Todesfall in der Familie"]},
+{lesson:"Plötzlich war alles anders", en:"ein Wendepunkt", dict:"Wendepunkt", uk:"переломний момент", ex:"Diese Reise war ein ___ in ihrem Leben.", ans:"Wendepunkt", col:["ein Wendepunkt im Leben", "an einem Wendepunkt stehen"]},
+{lesson:"Plötzlich war alles anders", en:"die Lebensgeschichte", dict:"Lebensgeschichte", uk:"життєва історія", ex:"Der alte Mann erzählt uns seine ___.", ans:"Lebensgeschichte", col:["die Lebensgeschichte erzählen", "eine bewegende Lebensgeschichte"]},
+{lesson:"Plötzlich war alles anders", en:"teilnehmen an Dat.", dict:"teilnehmen", uk:"брати участь у (чомусь)", ex:"Möchtest du an dem Projekt ___?", ans:"teilnehmen", col:["an einem Kurs teilnehmen", "an einer Umfrage teilnehmen"], say:"teilnehmen an"},
+{lesson:"Plötzlich war alles anders", en:"sich nicht mehr glücklich fühlen", dict:"glücklich", uk:"більше не почуватися щасливим", ex:"Er wollte etwas ändern, weil er sich nicht mehr ___ fühlte.", ans:"glücklich", col:["sich in der Arbeit nicht mehr glücklich fühlen", "sich endlich wieder glücklich fühlen"]},
+{lesson:"Plötzlich war alles anders", en:"andere berufliche Herausforderungen suchen", dict:"Herausforderung", uk:"шукати інші професійні виклики", ex:"Nach zehn Jahren wollte er andere berufliche ___ suchen.", ans:"Herausforderungen", col:["eine neue Herausforderung suchen", "sich einer Herausforderung stellen"]},
+{lesson:"Plötzlich war alles anders", en:"einen Bericht über ein Projekt sehen", dict:"Bericht", uk:"побачити репортаж про проєкт", ex:"Gestern habe ich im Fernsehen einen ___ über ein Projekt gesehen.", ans:"Bericht", col:["ein Bericht über etwas", "einen Bericht schreiben"]},
+{lesson:"Plötzlich war alles anders", en:"das Leben aus einer anderen Perspektive kennenlernen", dict:"Perspektive", uk:"побачити життя з іншої перспективи", ex:"Auf Reisen kann man das Leben aus einer anderen ___ kennenlernen.", ans:"Perspektive", col:["die Perspektive wechseln", "aus meiner Perspektive"]},
+{lesson:"Plötzlich war alles anders", en:"Studium ausprobieren, aber nicht abschließen", dict:"ausprobieren", uk:"спробувати навчання, але не закінчити його", ex:"Sie hat ein Studium ___, aber nicht abgeschlossen.", ans:"ausprobiert", col:["ein Studium abschließen", "ein Studium abbrechen"], say:"ein Studium ausprobieren, aber nicht abschließen"},
+{lesson:"Plötzlich war alles anders", en:"Erfahrungen mit Wildtieren sammeln", dict:"Wildtier", uk:"здобувати досвід роботи з дикими тваринами", ex:"Er möchte Erfahrungen mit Wildtieren ___.", ans:"sammeln", col:["Erfahrungen sammeln", "praktische Erfahrungen sammeln"]},
+{lesson:"Plötzlich war alles anders", en:"anderen Menschen Mut machen", dict:"Mut", uk:"підбадьорювати інших людей", ex:"Seine Geschichte kann anderen Menschen ___ machen.", ans:"Mut", col:["jemandem Mut machen", "viel Mut brauchen"]},
 ];
 const FORKS = [
 {lesson:"Cassandra 1", word:"halten", ok:["Ordnung","Abstand","ein Versprechen"], bad:["eine Entscheidung"], why:"Ordnung halten, Abstand halten, ein Versprechen halten, але eine Entscheidung treffen."},
@@ -327,6 +342,10 @@ const SORTS = [
  "Робота й професія":["in einem großen/kleinen Betrieb arbeiten", "produzieren", "die Bedingungen der Arbeiter", "automatisiert", "die monotone Tätigkeit", "die Handarbeit", "etwas von Hand machen", "die Konkurrenz", "die Ausbildung"],
  "Медицина":["die Hygiene", "als Pflegekraft arbeiten", "medizinische Geräte bedienen", "die Diagnose", "eine Krankheit heilen", "die Behandlung", "operieren", "die Pest"],
  "Школа й суспільство":["die Schulbildung", "die Unterrichtsform", "eine Gruppenarbeit machen", "die Disziplin", "streng sein", "tolerant sein", "eine Strafe bekommen", "(keine) Angst haben", "Medien nutzen"]}},
+{lesson:"Plötzlich war alles anders", title:"Про що ця фраза?", cats:{
+ "Події й історія життя":["eine Krisensituation","eine Trennung","ein Todesfall","ein Wendepunkt","die Lebensgeschichte"],
+ "Робота й навчання":["unzufrieden","das Gehalt","andere berufliche Herausforderungen suchen","Studium ausprobieren, aber nicht abschließen"],
+ "Проєкт і мотивація":["teilnehmen an Dat.","sich nicht mehr glücklich fühlen","einen Bericht über ein Projekt sehen","das Leben aus einer anderen Perspektive kennenlernen","Erfahrungen mit Wildtieren sammeln","anderen Menschen Mut machen"]}},
 ];
 
 /* ============================================================
@@ -501,7 +520,7 @@ function renderCard(fresh){
     ? `<div class="face-top"><span class="lang">Українською${tag}</span></div><div class="main"><p class="phrase">${esc(c.uk)}</p></div><p class="hint">Згадай німецькою · натисни, щоб перевернути</p>`
     : `<div class="face-top"><span class="lang">Deutsch${tag}</span>${sayBtn(c)}</div><div class="main"><p class="phrase">${esc(c.en)}</p></div><p class="hint">Натисни на картку, щоб перевернути</p>`;
   const top = rev ? [c.en, c.uk] : [c.uk, c.en];
-  const back = `<div class="back-head"><div class="t"><p class="big">${esc(top[0])}</p><p class="small">${esc(top[1])}</p></div><div class="side">${sayBtn(c)}${dictLink(c)}</div></div>
+  const back = `<div class="back-head"><div class="t"><p class="big">${esc(top[0])}</p>${rev ? `<p class="small">${esc(top[1])}</p>` : ''}</div><div class="side">${sayBtn(c)}${dictLink(c)}</div></div>
     <div class="block"><span class="label">Приклад · торкнись пропуску</span><p class="ex">${gapHTML(c)}</p></div>
     <div class="block"><span class="label">Колокації</span><div class="cols">${c.col.map(x=>`<span class="col">${esc(x)}</span>`).join('')}</div></div>`;
 
