@@ -324,6 +324,20 @@ const CARDS = [
 {lesson:"Plötzlich war alles anders", en:"Studium ausprobieren, aber nicht abschließen", dict:"ausprobieren", uk:"спробувати навчання, але не закінчити його", ex:"Sie hat ein Studium ___, aber nicht abgeschlossen.", ans:"ausprobiert", col:["ein Studium abschließen", "ein Studium abbrechen"], say:"ein Studium ausprobieren, aber nicht abschließen"},
 {lesson:"Plötzlich war alles anders", en:"Erfahrungen mit Wildtieren sammeln", dict:"Wildtier", uk:"здобувати досвід роботи з дикими тваринами", ex:"Er möchte Erfahrungen mit Wildtieren ___.", ans:"sammeln", col:["Erfahrungen sammeln", "praktische Erfahrungen sammeln"]},
 {lesson:"Plötzlich war alles anders", en:"anderen Menschen Mut machen", dict:"Mut", uk:"підбадьорювати інших людей", ex:"Seine Geschichte kann anderen Menschen ___ machen.", ans:"Mut", col:["jemandem Mut machen", "viel Mut brauchen"]},
+{lesson:"Arbeitswelt", en:"im Freien", dict:"draußen", uk:"на свіжому повітрі, надворі (= draußen)", ex:"Mein Büro ist klein, deshalb arbeite ich oft ___.", ans:"im Freien", col:["im Freien arbeiten", "im Freien übernachten"]},
+{lesson:"Arbeitswelt", en:"körperlich gut vorbereitet sein", dict:"körperlich", uk:"бути фізично добре підготовленим", ex:"Für diesen Beruf muss man ___ gut vorbereitet sein.", ans:"körperlich", col:["körperlich fit sein", "körperlich arbeiten"]},
+{lesson:"Arbeitswelt", en:"Die Menschen, die in diesem Bereich arbeiten, ...", dict:"Bereich", uk:"Люди, які працюють у цій сфері, ... (початок опису професії)", ex:"Die Menschen, die in diesem ___ arbeiten, müssen flexibel sein.", ans:"Bereich", col:["in einem Bereich arbeiten", "der Bereich Technik"], say:"Die Menschen, die in diesem Bereich arbeiten"},
+{lesson:"Arbeitswelt", en:"entwickeln", dict:"entwickeln", uk:"розробляти, розвивати (er entwickelt)", ex:"Ingenieure ___ neue Maschinen.", ans:"entwickeln", col:["ein Produkt entwickeln", "eine Idee entwickeln"]},
+{lesson:"Arbeitswelt", en:"ich kann mir (nicht) mein Leben ohne ... vorstellen.", dict:"vorstellen", uk:"я (не) можу уявити своє життя без ...", ex:"Ich kann mir mein Leben ohne Musik nicht ___.", ans:"vorstellen", col:["sich etwas (nicht) vorstellen können", "sich etwas gut vorstellen können"], say:"ich kann mir mein Leben ohne Musik nicht vorstellen"},
+{lesson:"Arbeitswelt", en:"sich bewegen", dict:"bewegen", uk:"рухатися (багато рухатися)", ex:"Wer im Büro sitzt, sollte sich in der Pause ___.", ans:"bewegen", col:["sich viel bewegen", "sich zu wenig bewegen"]},
+{lesson:"Arbeitswelt", en:"etwas von Technik und Elektronik verstehen", dict:"Technik", uk:"розумітися на техніці й електроніці", ex:"Ein Elektriker muss etwas von ___ und Elektronik verstehen.", ans:"Technik", col:["etwas von Autos verstehen", "nichts von Technik verstehen"]},
+{lesson:"Arbeitswelt", en:"Personen von A nach B bringen", dict:"bringen", uk:"перевозити людей з пункту А до пункту Б", ex:"Ein Busfahrer muss Personen von A nach B ___.", ans:"bringen", col:["jemanden nach Hause bringen", "Gäste zum Flughafen bringen"]},
+{lesson:"Arbeitswelt", en:"Briefe und Pakete zustellen", dict:"zustellen", uk:"доставляти листи й посилки", ex:"Der Postbote muss Briefe und Pakete ___.", ans:"zustellen", col:["ein Paket zustellen", "die Post zustellen"]},
+{lesson:"Arbeitswelt", en:"Metall bearbeiten", dict:"Metall", uk:"обробляти метал", ex:"In der Werkstatt muss man ___ bearbeiten.", ans:"Metall", col:["Holz bearbeiten", "Material bearbeiten"]},
+{lesson:"Arbeitswelt", en:"exakte Analysen machen", dict:"Analyse", uk:"робити точні аналізи", ex:"Im Labor muss man exakte ___ machen.", ans:"Analysen", col:["eine Analyse machen", "eine Analyse durchführen"]},
+{lesson:"Arbeitswelt", en:"bei jedem Wetter im Freien sein", dict:"Wetter", uk:"бути надворі за будь-якої погоди", ex:"Der Gärtner ist bei jedem ___ im Freien.", ans:"Wetter", col:["bei schönem Wetter", "bei schlechtem Wetter"]},
+{lesson:"Arbeitswelt", en:"gut verdienen", dict:"verdienen", uk:"добре заробляти", ex:"Ärzte ___ meistens sehr gut.", ans:"verdienen", col:["viel Geld verdienen", "wenig verdienen"]},
+{lesson:"Arbeitswelt", en:"keine geregelten Arbeitszeiten haben", dict:"Arbeitszeit", uk:"не мати чіткого робочого графіка", ex:"Ein Taxifahrer hat oft keine geregelten ___.", ans:"Arbeitszeiten", col:["geregelte Arbeitszeiten", "flexible Arbeitszeiten"]},
 ];
 const FORKS = [
 {lesson:"Cassandra 1", word:"halten", ok:["Ordnung","Abstand","ein Versprechen"], bad:["eine Entscheidung"], why:"Ordnung halten, Abstand halten, ein Versprechen halten, але eine Entscheidung treffen."},
@@ -346,6 +360,10 @@ const SORTS = [
  "Події й історія життя":["eine Krisensituation","eine Trennung","ein Todesfall","ein Wendepunkt","die Lebensgeschichte"],
  "Робота й навчання":["unzufrieden","das Gehalt","andere berufliche Herausforderungen suchen","Studium ausprobieren, aber nicht abschließen"],
  "Проєкт і мотивація":["teilnehmen an Dat.","sich nicht mehr glücklich fühlen","einen Bericht über ein Projekt sehen","das Leben aus einer anderen Perspektive kennenlernen","Erfahrungen mit Wildtieren sammeln","anderen Menschen Mut machen"]}},
+{lesson:"Arbeitswelt", title:"Про що ця фраза?", cats:{
+ "Умови роботи":["im Freien","bei jedem Wetter im Freien sein","körperlich gut vorbereitet sein","gut verdienen","keine geregelten Arbeitszeiten haben","sich bewegen"],
+ "Що роблять на роботі":["Personen von A nach B bringen","Briefe und Pakete zustellen","Metall bearbeiten","exakte Analysen machen","entwickeln"],
+ "Знання й вислови":["etwas von Technik und Elektronik verstehen","Die Menschen, die in diesem Bereich arbeiten, ...","ich kann mir (nicht) mein Leben ohne ... vorstellen."]}},
 ];
 
 /* ============================================================
